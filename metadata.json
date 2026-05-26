@@ -1,0 +1,6 @@
+{
+  "name": "Tuition Care",
+  "description": "বাংলা ভাষায় এআই চালিত ডে ট্র্যাকার, ছবি থেকে স্বয়ংক্রিয় ডিজিটাল পরীক্ষা জেনারেটর এবং শিক্ষার্থীদের জন্য আলাদা প্রোফাইল ও ইম্প্রুভমেন্ট ট্র্যাকিং সিস্টেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
